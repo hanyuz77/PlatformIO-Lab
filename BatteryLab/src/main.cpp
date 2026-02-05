@@ -27,16 +27,15 @@ const int ECHO_PIN = D5;   // Echo
 // 2) WIFI / FIREBASE CREDS
 // ==============================
 const char* WIFI_SSID = "UW MPSK";
-const char* WIFI_PASS = "x7j9Uk4k5WdpMNE5";
+const char* WIFI_PASS = "";
 
 // Firebase Web API Key + Email/Password (Auth user)
 UserAuth user_auth(
-  "AIzaSyAYA5lQq_ESlZvv_x-LoWnI_RdFM0Eef44",                       // Web API Key
+  "",                       // Web API Key
   "janicezhy77@gmail.com",  // Email
-  "12345678"                        // Password
+  ""                        // Password
 );
 
-// RTDB URL format: https://xxxx-default-rtdb.firebaseio.com/
 const char* DATABASE_URL = "https://esp-project-e2e7b-default-rtdb.firebaseio.com";
 
 // ==============================
